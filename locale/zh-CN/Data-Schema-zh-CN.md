@@ -1,12 +1,20 @@
 # 数据模式
 
-**数据模式的完整定义参见[《软件研发效能度量规范》标准度量体系](https://airtable.com/invite/l?inviteId=invReF2Fy0EHe5k6K&inviteToken=d47908ac0f1e1a3df3f78cc78c2241375389cca7779447b33df57364c78a2f89&utm_source=email)。**
+**数据模式的完整定义参见[《软件研发效能度量规范》标准度量体系](https://airtable.com/invite/l?inviteId=invReF2Fy0EHe5k6K&inviteToken=d47908ac0f1e1a3df3f78cc78c2241375389cca7779447b33df57364c78a2f89&utm_source=email)**（以下简称“标准”）。
 
-欢迎到[Q&A](https://github.com/merico-dev/lake/discussions/categories/q-a)提问！请为问题添加“data schema”标签。
+欢迎到 [Q&A](https://github.com/merico-dev/lake/discussions/categories/q-a) 板块提问！请为问题添加“data schema”标签。
 
-## 属性
+## 视图
 
-A metric can be applied to multiple stages or scopes. It also belongs to different domains and types. All these properties are specified in the following fields. Grouping over a field can help select the metrics of concern.
+一个度量指标可以应用在不同的数据集上。为表述方便，我们将这些数据集称为“视图”。标准定义了如下几类视图。
+
+### 范围
+
+A metric can be calculated against one of the scopes below.
+
+* Project: A unit of work.
+* Team: A group of people.
+* Iteration: A period of time.
 
 ### 状态
 
@@ -18,13 +26,5 @@ The standard operations are defined in the Operations table.
 
 ### 价值流
 
-### 应用范围
-
-A metric can be calculated against one of the scopes below.
-
-* Project: A unit of work.
-* Team: A group of people.
-* Iteration: A period of time.
-
-### 类型
+## 类型
 
