@@ -24,14 +24,26 @@ different version of JIRA API, that provide different query and results. they ha
 ## Jira Values
 
 - common types
+
   date, number, string,... jira support the common types
+
 - jira object type
+
   jira object type has id, key, name and other properties. jira issuetype, jira status and jira status cateory are jira object type.
   the value of jira object type could be any value by the users definition. while do caculating, we may need a fields mapping
+
+  `{ 
+  id: 100001,
+  key: 'xx',
+  name: 'jira_name'
+}`
+
 - jira type
+
   Jira type is a type defined by user. that could be anything .
   the user defined type is go with custom field. 
-  eg. we get the sprint field id customfields_100024 and get the sprint value.
+
+  eg. we get the sprint field id `customfields_100024` and get the sprint value.
   we may get a 'string' that's sprint name. we may get an object with sprint fields. we may get a 'string' is a serialized object/class.
 
   `Sprint 1`
