@@ -59,47 +59,47 @@ different version of JIRA API, that provide different query and results. they ha
 
 - Jira Fields
 
-get all fields and custom fields. so we can find the field id we needed
+  get all fields and custom fields. so we can find the field id we needed
 
 - Jira Status
 
-get all issue status. config the enrichment if we need some aggregation for business logic
+  get all issue status. config the enrichment if we need some aggregation for business logic
 
 - Jira Issue Types
 
-get all issue types. config the enrichment if we need some aggregation for business logic
+  get all issue types. config the enrichment if we need some aggregation for business logic
 
 - Jira Priority
 
-get all issue priorities. config the enrichment if we need some aggregation for business logic
+  get all issue priorities. config the enrichment if we need some aggregation for business logic
 
 ### Get Jira Projection Infos
  
 - Jira Projects
 
-Sync All from jira would take too much time/space. list the project and choose the needs would be helpful
+  Sync All from jira would take too much time/space. list the project and choose the needs would be helpful
 
 - Jira Boards/Sprint
 
-Run a scrum project, the sprint would be useful.list the scrum board and sprints for the next enrichment would be useful.
+  Run a scrum project, the sprint would be useful.list the scrum board and sprints for the next enrichment would be useful.
 
 ### Get Jira Datas
 
 - Jira Issue
 
-jira issue is the basic data we always needed.
+  jira issue is the basic data we always needed.
 
   - Jira Issue Changelog
 
-  issue always return the updated fields. get changelogs for the timeline
+    issue always return the updated fields. get changelogs for the timeline
 
   - Jira Issue Worklog
 
-  get the timespent details
+    get the timespent details
 
   - Jira Issue Remotelinks
 
-  get the relations of issue with external source
+    get the relations of issue with external source
 
   - Jira Issue Comments
 
