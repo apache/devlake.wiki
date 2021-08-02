@@ -32,26 +32,35 @@
 
 <table>
   <tr>
-    <td>指标名称</td><td></td>
+    <td>指标名称</td><td colspan=2></td>
+  </tr>
   <tr>
+    <td>概念描述</td><td></td><td></td>
+  </tr>
   <tr>
-    <td>概念描述</td><td></td>
+    <td>计算方法</td><td></td><td></td>
+  </tr>
   <tr>
+    <td>依赖指标</td><td></td><td></td>
+  </tr>
   <tr>
-    <td>计算方法</td><td></td>
+    <td rowspan=3>视图</td><td>范围</td><td></td>
+  </tr>
   <tr>
+    <td>状态</td><td></td>
+  </tr>
   <tr>
-    <td>范围</td><td></td>
+    <td>...</td><td></td>
+  </tr>
   <tr>
-  <tr>
-    <td>属性</td><td></td>
-  <tr>
-  <tr>
-    <td>价值流</td><td></td>
-  <tr>
+    <td rowspan=3>分类</td><td>价值流</td><td></td>
+  </tr>
   <tr>
     <td>交付模式</td><td></td>
+  </tr>
   <tr>
+    <td>...</td><td></td>
+  </tr>
 </table>
 
 ## 3. 视图
