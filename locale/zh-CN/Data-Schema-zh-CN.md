@@ -50,7 +50,7 @@
     <td>依赖指标</td><td colspan=2></td>
   </tr>
   <tr>
-    <td rowspan=4>视图</td><td>范围</td><td></td>
+    <td rowspan=4>视图</td><td>范围</td><td> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </td>
   </tr>
   <tr>
     <td>状态</td><td></td>
