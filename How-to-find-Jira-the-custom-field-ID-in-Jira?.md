@@ -17,13 +17,18 @@ Note: the keywords to search are the name of the field you're using to describe 
 
 ***
 
-# Step 4. Find the actual name of the field JIRA_ISSUE_EPIC_KEY_FIELD
+# Step 4. Find the key of the field JIRA_ISSUE_EPIC_KEY_FIELD
 <div><img src="https://user-images.githubusercontent.com/61080/133385950-672d5e5b-5956-46d3-8825-10d035ca4072.png" width="800px"></div>
-
 
 ***
 
-# Step 5. Repeat Step 3-4, find the actual name of the field JIRA_ISSUE_STORYPOINT_FIELD
+# Step 5. Find the key of the field JIRA_ISSUE_EPIC_KEY_FIELD
+In this case, the key of field JIRA_ISSUE_EPIC_KEY_FIELD is 10024. Therefore, your JIRA_ISSUE_EPIC_KEY_FIELD should be `customfield_10024`
+<div><img src="https://user-images.githubusercontent.com/14050754/133395831-ae8594c1-c81d-4a4d-be7c-466e56ace5ee.png" width="800px"></div>
+
+***
+
+# Step 6. Repeat Step 3-5, find the actual name of the field JIRA_ISSUE_STORYPOINT_FIELD
 Note: the keywords to search are the name of the field you're using to describe **the story points of an issue**.
 
 
