@@ -11,8 +11,8 @@ Everyone could create issues during iteration, @Louis is responsible for monitor
 | day  | time                            | phase                 | Remark                                                       |
 | ---- | ------------------------------- | --------------------- | ------------------------------------------------------------ |
 | 1    | Fri 09:00 CST                   | Iteration Planning    | Iteration issue describes all issues that have to be done @klesh |
-|      | Fri 13:00 CST / Fri 09:00 AST   | Development Begin     |                                                              |
-| 7    | Mon 18:00 CST/Fri 18:00 AST     | Development End       | All features should be done, no more feature from this point |
+|      | Fri 13:00 CST / Fri 09:00 AST   | Development Begins    |                                                              |
+| 7    | Mon 18:00 CST/Fri 18:00 AST     | Development Ends      | All features should be done, no more feature from this point |
 | 8    | Tue 09:00 CST/ Monday 09:00 AST | Test / Bugfix         | QA @kevin                                                    |
 | 10   | Thu 18:00 CST / Thu 09:00 AST   | Code freeze / Release | Images should be built, changelog/release-note should be updated @jon |
 
