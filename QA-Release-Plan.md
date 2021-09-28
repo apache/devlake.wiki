@@ -1,5 +1,3 @@
-# QA Release Plan
-
 ## Assumptions
 
 1. We are testing this application as if we know a lot about that application. We know how to read configs and code within the project to figure out things
