@@ -36,6 +36,8 @@ You can also look in our 1Password Vault here: Vaults > Triforce > Sample Config
 
 5. Verify that all the correct values exist in the .env file
 
+6. Run `docker-compose up -d` to start up the other services
+
 ### Run all the POST requests to collect and enrich data
 
 1. Run `./scripts/pm.sh`
