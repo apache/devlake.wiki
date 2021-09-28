@@ -34,6 +34,8 @@ You can also look in our 1Password Vault here: Vaults > Triforce > Sample Config
 
 4. Copy all values manually from the 1Password text files and save.
 
+NOTE: Make sure DB connection string uses host name `mysql`
+
 5. Verify that all the correct values exist in the .env file
 
 6. Run `docker-compose up -d` to start up the other services
