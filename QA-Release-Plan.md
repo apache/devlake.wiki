@@ -39,6 +39,8 @@ You can also look in our 1Password Vault here: Vaults > Triforce > Sample Config
 ### Run all the POST requests to collect and enrich data
 
 1. Run `./scripts/pm.sh`
+2. Wait until finished (~30 minutes)
+3. Look for any errors in the logs and report them with as much context as possible
 
 ### View the Grafana Dashboard and verify the charts
 
