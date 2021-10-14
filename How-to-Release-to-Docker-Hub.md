@@ -71,15 +71,15 @@ docker rmi -f $(docker images -a -q)
 ```
 5. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
 
-## Push Production Images to Docker Hub
-
-1. `docker push mericodev/lake:x.y.z`
-2. `docker push mericodev/config-ui:x.y.z`
-
 ## Update the code in github for new version tags
 
 1. Push the `docker-compose.yml` file up in a pull request with the new production tagnames
 2. Have someone merge and review it
+
+## Push Production Images to Docker Hub
+
+1. `docker push mericodev/lake:x.y.z`
+2. `docker push mericodev/config-ui:x.y.z`
 
 ## Update github with new version tag
 
