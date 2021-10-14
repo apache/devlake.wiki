@@ -25,12 +25,13 @@ NOTE: It is important that you change "tagname" to the next tag based on github 
 1. `cd config-ui`
 2. `npm i`
 3. `npm run build`
+4. `docker build -t mericodev/config-ui:0.3.0 .`
 
 ## Build Lake Docker Image
 
 1. cd to project root
 2. update your .env file with this line: `DB_URL=merico:merico@tcp(mysql:3306)/lake?charset=utf8mb4&parseTime=True`
-3. `docker build -t tagname .`
+3. `docker build -t docker push mericodev/lake:0.3.0 .`
 
 ## Test and Verify Everything Locally
 
