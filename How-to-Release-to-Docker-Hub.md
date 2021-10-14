@@ -28,7 +28,7 @@ NOTE: It is important that you change "tagname" to the next tag based on github 
 ## Build Lake Docker Image Locally
 
 1. cd to project root
-2. `docker build -t docker push mericodev/lake:x.y.z .`
+2. `docker build -t mericodev/lake:x.y.z .`
 
 ## Test and Verify Everything Locally
 
@@ -54,7 +54,7 @@ And see a 200 Response.
 
 5. You should be able to see the config ui here: http://localhost:4000/
 
-## Push Both Images to Docker Hub
+## Push Test Images to Docker Hub
 
 1. `docker push mericodev/lake:x.y.z-test`
 2. `docker push mericodev/config-ui:x.y.z-test`
@@ -62,10 +62,17 @@ And see a 200 Response.
 ## Verify again locally with the Docker Hub Images
 
 1. Revert the changes you made to `docker-compose.yml`
-2. Update the tag names for both images in `docker-compose.yml` to the new tagname you pushed
+2. Update the tag names for both images in `docker-compose.yml` to the new tagname you pushed (x.y.z-test)
 3. Run the docker images `docker-compose down; docker-compose up -d` that you pull from docker hub
-4. Full QA Verification by @kevin
-5. Push the `docker-compose.yml` file up in a pull request with the new tagname
+4. Clean your local machine of cached docker images
+```
+docker rm -f $(docker ps -a -q)
+docker rmi -f $(docker images -a -q)
+```
+4. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
+5. Push the `docker-compose.yml` file up in a pull request with the new tagnames
 6. Merge it and create a tag in github that matches your tagname
 
 ## Update github with new version tag
+
+https://github.com/merico-dev/lake/releases/new
