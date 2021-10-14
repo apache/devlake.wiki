@@ -69,3 +69,5 @@ And see a 200 Response.
 4. Verify the same as above
 5. Push the `docker-compose.yml` file up in a pull request with the new tagname
 6. Merge it and create a tag in github that matches your tagname
+
+## Update github with new version tag
