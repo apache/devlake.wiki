@@ -9,7 +9,7 @@ https://hub.docker.com/repository/docker/mericodev/config-ui
 https://hub.docker.com/repository/docker/mericodev/lake
 ```
 
-## Prerequisits
+## Prerequisites
 
 1. Clone the repo
 2. Make sure you are on the `main` branch
@@ -20,23 +20,21 @@ https://hub.docker.com/repository/docker/mericodev/lake
 
 NOTE: It is important that you change "tagname" to the next tag based on github tags. https://github.com/merico-dev/lake/tags
 
-## Build Config-UI Docker Image
+## Build Config-UI Docker Image Locally
 
 1. `cd config-ui`
-2. `npm i`
-3. `npm run build`
-4. `docker build -t mericodev/config-ui:0.3.0 .`
+2. `docker build -t mericodev/config-ui:x.y.z .`
 
-## Build Lake Docker Image
+## Build Lake Docker Image Locally
 
 1. cd to project root
-2. update your .env file with this line: `DB_URL=merico:merico@tcp(mysql:3306)/lake?charset=utf8mb4&parseTime=True`
-3. `docker build -t docker push mericodev/lake:0.3.0 .`
+2. Update your .env file with this line: `DB_URL=merico:merico@tcp(mysql:3306)/lake?charset=utf8mb4&parseTime=True`
+3. `docker build -t docker push mericodev/lake:x.y.z .`
 
 ## Test and Verify Everything Locally
 
-1. For this, you will need to change the `docker-compose.yml` file from `image: mericodev/lake:0.2.0` to `build: .`
-2. Change the `docker-compose.yml` again from `image: mericodev/config-ui:0.2.0` to `build: config-ui/.`
+1. For this, you will need to change the `docker-compose.yml` file from `image: mericodev/lake:x.y.z` to `build: .`
+2. Change the `docker-compose.yml` again from `image: mericodev/config-ui:x.y.z` to `build: config-ui/.`
 3. Restart docker containers with `docker-compose down; docker-compose up -d`
 4. You should be able to run 
 
@@ -58,8 +56,8 @@ And see a 200 Response.
 
 ## Push Both Images to Docker Hub
 
-1. `docker push mericodev/lake:tagname`
-2. `docker push mericodev/config-ui:tagname`
+1. `docker push mericodev/lake:x.y.z-test`
+2. `docker push mericodev/config-ui:x.y.z-test`
 
 ## Verify again locally with the Docker Hub Images
 
