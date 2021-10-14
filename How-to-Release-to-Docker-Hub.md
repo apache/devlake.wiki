@@ -69,7 +69,7 @@ And see a 200 Response.
 docker rm -f $(docker ps -a -q)
 docker rmi -f $(docker images -a -q)
 ```
-4. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
+5. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
 
 ## Push Production Images to Docker Hub
 
