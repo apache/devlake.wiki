@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Dev Lake wiki!
 
 ## How we work together
