@@ -66,7 +66,7 @@ And see a 200 Response.
 1. Revert the changes you made to `docker-compose.yml`
 2. Update the tag names for both images in `docker-compose.yml` to the new tagname you pushed
 3. Run the docker images `docker-compose down; docker-compose up -d` that you pull from docker hub
-4. Verify the same as above
+4. Full QA Verification by @kevin
 5. Push the `docker-compose.yml` file up in a pull request with the new tagname
 6. Merge it and create a tag in github that matches your tagname
 
