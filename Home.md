@@ -15,7 +15,7 @@ Welcome to the Dev Lake wiki!
 
 * [How-Dev-Lake-compares-to-similar-products](https://github.com/merico-dev/lake/wiki/How-Dev-Lake-compares-to-similar-products)
 
-## Architechture
+## Architecture
 
 * [Data-Schema](https://github.com/merico-dev/lake/wiki/Data-Schema)
 * [Domain Layer Design](https://github.com/merico-dev/lake/wiki/Domain-Layer-Design)
