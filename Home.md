@@ -8,6 +8,7 @@ Welcome to the Dev Lake wiki!
 
 ## How To Guides
 
+* [How to use Config Ui Triggers](https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page)
 * [How-to-find-the-custom-field-ID-in-Jira](https://github.com/merico-dev/lake/wiki/How-to-find-the-custom-field-ID-in-Jira)
 * [How-to-Release-to-Docker-Hub](https://github.com/merico-dev/lake/wiki/How-to-Release-to-Docker-Hub)
 
