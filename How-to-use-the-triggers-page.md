@@ -1,5 +1,3 @@
-# How to use the triggers page
-
 This page is found locally when you go to http://localhost:4000/triggers
 
 ## Overview
