@@ -17,10 +17,19 @@
    * 2.2 进入 config-UI
 
 3. 通过 config-UI 配置数据<br>
-   * 3.1 点击
-      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div>
+   * 3.1 进入 config-UI
+      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="1000px"></div>
 
-   * 3.2
+   * 3.2 输入用户名密码
+   * 3.3 添加数据源。目前支持 4 种DevOps工具：
+      * [Collect Github data](https://github.com/merico-dev/lake/blob/main/plugins/github/README.md)
+      * [Collect Gitlab data](https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md)
+      * [Collect Jenkins data](https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md)
+      * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
 4. 收集数据
+   * 4.1 点击左侧导航里的 `Triggers`，进入数据收集页面
+   * 4.2 根据待收集的数据配置 json。此 json 包含 2 个 lists：第1个 list 决定收集的数据范围，第 2 个 list 决定数据转换的范围。配置方法：
+      * 
+
 
 5. 查看图表
