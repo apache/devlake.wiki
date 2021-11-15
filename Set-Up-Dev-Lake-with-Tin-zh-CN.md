@@ -28,9 +28,10 @@
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
 4. 收集数据
    * 4.1 点击左侧导航里的 `Triggers`，进入数据收集页面
-   * 4.2 根据待收集的数据配置 json。此 json 包含 2 个 lists：第1个 list 决定收集的数据范围，第 2 个 list 决定数据转换的范围。配置方法：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
+   * 4.2 根据待收集的数据配置 json。配置方法参考：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
-   * 4.3 点击 `Trigger Connection` 按钮，等待数据收集完成。
+   * 4.3 点击 `Trigger Collection` 按钮，等待数据收集完成。
+      <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
 5. 查看图表
    * 5.1 数据收集完成后，点击左上角的 `View Dashboards` 按钮
