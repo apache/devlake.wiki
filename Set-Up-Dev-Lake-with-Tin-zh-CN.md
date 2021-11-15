@@ -1,3 +1,6 @@
+[English](https://github.com/merico-dev/lake/wiki/Home) | [中文](https://github.com/merico-dev/lake/wiki/Home-zh-CN) |
+| --- | --- |
+
 # 目的
 使用 Tin 可以快速在云端帮助 xxx
 
