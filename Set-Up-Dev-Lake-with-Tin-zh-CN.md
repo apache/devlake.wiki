@@ -28,8 +28,16 @@
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
 4. 收集数据
    * 4.1 点击左侧导航里的 `Triggers`，进入数据收集页面
-   * 4.2 根据待收集的数据配置 json。此 json 包含 2 个 lists：第1个 list 决定收集的数据范围，第 2 个 list 决定数据转换的范围。配置方法：
-      * 
-
+   * 4.2 根据待收集的数据配置 json。此 json 包含 2 个 lists：第1个 list 决定收集的数据范围，第 2 个 list 决定数据转换的范围。配置方法：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
+      <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
+   * 4.3 点击 `Trigger Connection` 按钮，等待数据收集完成。
 
 5. 查看图表
+   * 5.1 数据收集完成后，点击左上角的 `View Dashboards` 按钮
+   * 5.2 输入用户名 `admin`, 密码 `admin`
+   * 5.3 查看 Demo Dashboards
+
+# 恭喜你！配置完毕。
+你已经看到了我们预置的数据面板，你可以：
+* 将数据面板链接分享给你的同事们
+* 在 Grafana 上通过 SQL 创建自定义图表。所有的数据存在 mysql 里，可以通过 Navicat, PgAdmin 等连接此数据库查看详细 Schema 信息。
