@@ -6,7 +6,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 
 # Table of Installation steps
 [1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
-[2. Set passwords for `config-ui` and `mysql`](#2-Very-important-Set-the-password-for-config-ui-and-mysql)<br/>
+[2. Set passwords for `config-UI` and `MySQL`](#2-Very-important-Set-the-password-for-config-ui-and-mysql)<br/>
 [3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)<br/>
 [4. Trigger Data collection](#4-Trigger-Data-collection)<br/>
 [5. Browse dashboards and charts](#5-Browse-dashboards-and-charts)<br/>
