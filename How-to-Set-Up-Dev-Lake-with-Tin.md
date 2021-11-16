@@ -20,19 +20,17 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
      
    * 1.2 Log in to Tin with your email, github account or mobile number.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
-     
-     
-   * 1.3 Enter an 'Application Name', click the "Clone" button to clone the Tin app to your workspace.
+
+   * 1.3 After logging in, enter the valid license provided by Merico. The license will specify the free experience time, after which the Tin application will automatically stop running. Other form fields such as "Application Name" and "Tag" are optional.
+     <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
+
+   * 1.4 Click "Clone" button to clone the Tin app to your workspace.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
 
-     **Notice:** After entering a valid license provided by Merico, you can experience the current Tin app for free. The license will specify the free experience time, and the Tin app will automatically stop running after this time.
-     <div><img src="https://user-images.githubusercontent.com/8170159/141932109-f5557860-edc2-4375-8cce-3e19e43ebfc9.png" width="600px"></div><br>
-
-
-   * 1.4 Click "RUN NOW" to start the app
+   * 1.5 Click "RUN NOW" to start the app
      <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
 
-   * 1.5 Click the "Endpoint List" button to go to the Endpoint list, with the entry points for all apps displayed.
+   * 1.6 Click the "Endpoint List" button to go to the Endpoint list, with the entry points for all apps displayed.
      <div><img src="https://user-images.githubusercontent.com/8170159/141944010-a1993628-31b0-45f2-b6f0-5d3a58f37f78.png" width="600px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
      
