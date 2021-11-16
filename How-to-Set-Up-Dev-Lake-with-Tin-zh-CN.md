@@ -45,10 +45,10 @@
    * 2.1 点击 Endpoint 右侧的密码锁按钮
      <div><img src="https://user-images.githubusercontent.com/8170159/141955116-4ae208f5-c964-445b-abc7-5b6afcfbfc1a.png" width="800px"></div><br>
    * 2.2 保持 Basic Auth 开关开启，输入用户名后，点击生成密码
-     <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="800px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="600px"></div><br>
    * 2.3 保存密码，点击确定，点击应用操作栏按钮，启动或重启应用
-     <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
-     <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="600px">
+      <img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
 
 ## 3. 通过 config-UI 配置 Dev Lake 数据源<br>
    * 3.1 点击 config-ui 右侧的链接
