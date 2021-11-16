@@ -1,12 +1,12 @@
 [English](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin) | [中文](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin-zh-CN) |
 | --- | --- |
 
-# 目的
+# Goal
 Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard to your team.
 
 # Table of Installation steps
 [1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
-[2. Set Endpoint的密码](#2-(Very-important!!!)-Set-the-password-for-`config-ui`-and-`mysql`)<br/>
+[2. Set passwords for `config-ui` and `mysql`](#2-Very-important-Set-the-password-for-config-ui-and-mysql)<br/>
 [3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)<br/>
 [4. Trigger Data collection](#4-Trigger-Data-collection)<br/>
 [5. Browse dashboards and charts](#5-Browse-dashboards-and-charts)<br/>
