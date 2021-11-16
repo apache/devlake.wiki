@@ -5,11 +5,11 @@
 通过 Tin 在云端环境构建 Dev Lake，可以更快速的体验 Dev Lake，并把配置好的数据大盘分享给你的团队。
 
 # 安装步骤目录
-[1.克隆Dev Lake应用](#1-登录-teamcode-使用-tin-克隆应用)<br/>
-[2.设置Endpoint的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
-[3.配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
-[4.收集数据](#4-收集数据)<br/>
-[5.查看图表](#5-查看图表)<br/>
+[1. 克隆 Dev Lake 应用](#1-登录-teamcode-使用-tin-克隆应用)<br/>
+[2. 设置 config-UI 和 MySQL 的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
+[3. 配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
+[4. 收集数据](#4-收集数据)<br/>
+[5. 查看图表](#5-查看图表)<br/>
 
 # 步骤
 
@@ -36,11 +36,9 @@
      <div><img src="https://user-images.githubusercontent.com/8170159/141944010-a1993628-31b0-45f2-b6f0-5d3a58f37f78.png" width="600px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
 
-   * 1.6 点击 "Primary Endpoint" 按钮进入config-ui Endpoint。
-     <div><img src="https://user-images.githubusercontent.com/8170159/141945081-3737db12-8f39-41cd-a06a-6c0cc22e8505.png" width="600px"></div><br>
      
 
-## 2. （非常重要！！！）使用 Tin 分别设置 config-ui Endpoint 和 mysql Endpoint 的密码
+## 2. （非常重要！！！）使用 Tin 分别设置 config-ui 和 mysql 的密码
    
    **免责声明：** 您可以通过设置用户名和密码来保护隐私信息，若没有设置用户名和密码引起信息泄露（如token泄露）我们概不负责，亦不承担任何法律责任。
    
