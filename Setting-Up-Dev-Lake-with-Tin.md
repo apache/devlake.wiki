@@ -2,7 +2,7 @@
 | --- | --- |
 
 # Goal
-Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard with your team.
+Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard with your team. Tin auto-builds environment without cumbersome process to install dependencies. 
 
 # Table of Installation steps
 [1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
