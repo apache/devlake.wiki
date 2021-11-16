@@ -5,11 +5,11 @@
 Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard to your team.
 
 # Table of Installation steps
-[1.Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
-[2.设置Endpoint的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
-[3.配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
-[4.收集数据](#4-收集数据)<br/>
-[5.查看图表](#5-查看图表)<br/>
+[1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
+[2. Set Endpoint的密码](#2-(Very-important!!!)-Set-the-password-for-`config-ui`-and-`mysql`)<br/>
+[3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)<br/>
+[4. Trigger Data collection](#4-Trigger-Data-collection)<br/>
+[5. Browse dashboards and charts](#5-Browse-dashboards-and-charts)<br/>
 
 # 步骤
 
@@ -62,7 +62,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
 
 
-** 4. Data collection
+** 4. Trigger Data collection
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
    * 4.2 Modify the json according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
