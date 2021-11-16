@@ -5,7 +5,7 @@
 Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard to your team.
 
 # Table of Installation steps
-[1.Clone Dev Lake](#1-登录-teamcode-使用-tin-克隆应用)<br/>
+[1.Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
 [2.设置Endpoint的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
 [3.配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
 [4.收集数据](#4-收集数据)<br/>
