@@ -14,7 +14,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 # Installation Steps
 
 ## 1. Login to Tin and clone the Dev Lake app
-   * 1.1 Get the link of the app to be cloned and open it in the browser.
+   * 1.1 Open this [link](https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
      
      
      
