@@ -11,7 +11,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 [4. Trigger Data collection](#4-Trigger-Data-collection)<br/>
 [5. Browse dashboards and charts](#5-Browse-dashboards-and-charts)<br/>
 
-# 步骤
+# Installation Steps
 
 ## 1. Login to Tin and clone the Dev Lake app
    * 1.1 Get the link of the app to be cloned and open it in the browser.
