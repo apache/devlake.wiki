@@ -2,7 +2,7 @@
 | --- | --- |
 
 # Goal
-Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard to your team.
+Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard with your team.
 
 # Table of Installation steps
 [1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
@@ -64,11 +64,11 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
    * 4.2 Modify the json according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
-   * 4.3 Click `Trigger Collection`, wait for data collection completed.
+   * 4.3 Click `Trigger Collection`, wait for the data collection to complete.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
 ** 5. Browse dashboards and charts
-   * 5.1 After data collection is completed, click `View Dashboards` button in the top-left corner of the page.
+   * 5.1 After the data collection is complete, click `View Dashboards` button in the top-left corner of the page.
    * 5.2 Enter username `admin` and password `admin`
    * 5.3 Browse Demo Dashboards
      <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
