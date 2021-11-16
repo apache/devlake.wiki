@@ -1,28 +1,79 @@
 [English](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin) | [中文](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin-zh-CN) |
 | --- | --- |
 
+# 目的
+Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard to your team.
 
-3. Configuration of data sources<br>
-   * 3.1 Go to the 'Config-UI' page
-      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="1000px"></div>
+# Table of Installation steps
+[1.Clone Dev Lake](#1-登录-teamcode-使用-tin-克隆应用)<br/>
+[2.设置Endpoint的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
+[3.配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
+[4.收集数据](#4-收集数据)<br/>
+[5.查看图表](#5-查看图表)<br/>
 
+# 步骤
+
+## 1. Login to Tin and clone the Dev Lake app
+   * 1.1 Get the link of the app to be cloned and open it in the browser.
+     
+     
+     
+   * 1.2 Log in to Tin with your email, github account or mobile number.
+     <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
+     
+     
+   * 1.3 Enter an 'Application Name', click the "Clone" button to clone the Tin app to your workspace.
+     <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
+
+     **Notice:** After entering a valid license provided by Merico, you can experience the current Tin app for free. The license will specify the free experience time, and the Tin app will automatically stop running after this time.
+     <div><img src="https://user-images.githubusercontent.com/8170159/141932109-f5557860-edc2-4375-8cce-3e19e43ebfc9.png" width="600px"></div><br>
+
+
+   * 1.4 Click "RUN NOW" to start the app
+     <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
+
+   * 1.5 Click the "Endpoint List" button to go to the Endpoint list, with the entry points for all apps displayed.
+     <div><img src="https://user-images.githubusercontent.com/8170159/141944010-a1993628-31b0-45f2-b6f0-5d3a58f37f78.png" width="600px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
+     
+
+## 2. (Very important!!!) Set the password for `config-ui` and `mysql`
+   
+   **Disclaimer:** You can protect your private information by setting username and password, we are not responsible or liable for any information leakage (such as token leakage) caused by not setting username and password.
+   
+   * 2.1 Click the password lock button on the right side of the Endpoint
+     <div><img src="https://user-images.githubusercontent.com/8170159/141955116-4ae208f5-c964-445b-abc7-5b6afcfbfc1a.png" width="800px"></div><br>
+   * 2.2 Keep the Basic Auth switch on, enter the username and click Generate Password
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="800px"></div><br>
+   * 2.3 Save the password, click OK, click the App Action Bar button to start or restart the app
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
+
+## 3. Configure data sources for Dev Lake<br>
+   * 3.1 Go to 'Config-UI' page by the link at the right
+     <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
    * 3.2 Enter username and password set in Step2
-   * 3.3 Add data sources. Currently, 4 DevOps tools are supported：
+     <div><img src="https://user-images.githubusercontent.com/14050754/141824150-379152cf-0632-4123-8249-3b6fcd235611.png" width="400px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/14050754/141823909-1a85390a-fc6f-4d46-a7c1-fc7b8ac9d724.png" width="800px"></div><br>
+   * 3.3 Add data sources. 4 DevOps tools are supported：
       * [Collect Github data](https://github.com/merico-dev/lake/blob/main/plugins/github/README.md)
       * [Collect Gitlab data](https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md)
       * [Collect Jenkins data](https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md)
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
-4. Data collection
+
+
+** 4. Data collection
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
    * 4.2 Modify the json according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
    * 4.3 Click `Trigger Collection`, wait for data collection completed.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
-5. Browse dashboards and charts
+** 5. Browse dashboards and charts
    * 5.1 After data collection is completed, click `View Dashboards` button in the top-left corner of the page.
    * 5.2 Enter username `admin` and password `admin`
    * 5.3 Browse Demo Dashboards
+     <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
 
 # Congratulations! 
 Now you've seen the pre-defined dashboards and charts, you can continue:
