@@ -6,24 +6,40 @@
 
 # 步骤
 
-1. 登录 Tin clone 项目<br>
-   * 1.1 使用邮箱或账号密码注册/登录Tin
+1. 登录 TeamCode ，使用 Tin 克隆应用<br>
+   * 1.1 获取将要克隆的应用链接，在浏览器中打开。
+     
+     
+     
+   * 1.2 未登录用户：需要输入邮箱或手机号，获取并填写验证码，点击“注册/登录”按钮，开始使用 TeamCode 提供的服务。
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
-   * 1.2 点击“Clone”按钮，将 Tin 克隆到自己的工作空间。
+     
+     
+   * 1.3 已登录用户：可修改 “General” 处基本信息，设置完成后点击 “Clone” 按钮，将 Tin 应用克隆到自己的工作空间。
      <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
-   * 1.3 点击 "立即运行"，启动此容器。
-     <div><img src="https://user-images.githubusercontent.com/14050754/141820452-ce3aa795-8772-4d9c-b303-5f8ec3375b30.png" width="600px"></div><br>
-   * 1.4 点击 "Endpoint List" 按钮，进入 Endpoint 列表，下方显示所有应用的入口
+
+     **提示：** 输入Merico提供的有效许可后，您可以免费体验当前Tin应用。许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。
+     <div><img src="https://user-images.githubusercontent.com/8170159/141932109-f5557860-edc2-4375-8cce-3e19e43ebfc9.png" width="600px"></div><br>
+
+
+   * 1.4 点击 "RUN NOW"，启动这个应用。
+     <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="800px"></div><br>
+
+   * 1.5 点击 "Endpoint List" 按钮，进入 Endpoint 列表，下方显示所有应用的入口
      <div><img src="https://user-images.githubusercontent.com/14050754/141822123-cedc67ba-e6b7-4a11-acb7-7ac525f3e450.png" width="600px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/14050754/141822574-b9778051-0798-493c-b3f1-2e8f0dce870e.png" width="800px"></div><br>
 
-2. （非常重要！！！）使用 Tin 给 config-ui 和 mysql 这 2 个Endpoints 设置密码
+2. （非常重要！！！）使用 Tin 分别设置 config-ui Endpoint 和 mysql Endpoint 的密码
+   
+   **免责声明：** 您可以通过设置用户名和密码来保护隐私信息，若没有设置用户名和密码引起信息泄露（如token泄露）我们概不负责，亦不承担任何法律责任。
+   
    * 2.1 点击 Endpoint 右侧的密码锁按钮
-     ![Lock the endpoint](https://user-images.githubusercontent.com/8170159/141804529-75de9421-1b05-49bd-b130-3941dfa3e236.jpg)<br>
-   * 2.2 保持 Basic Auth 开关开启并点击生成密码
-     ![Generate a password](https://user-images.githubusercontent.com/8170159/141811396-024fcb1d-59df-44fa-b93c-07b7c538beb6.jpg)<br>
-   * 2.3 请保存好密码并点击确定
-     ![Save the password](https://user-images.githubusercontent.com/8170159/141813097-295fbb8a-cbd5-42f2-ab3c-cbaf377fdebf.jpg)<br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929257-faa974c8-6672-4182-9bfa-bc8002828772.png" width="800px"></div><br>
+   * 2.2 保持 Basic Auth 开关开启，输入用户名后，点击生成密码
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="800px"></div><br>
+   * 2.3 保存密码，点击确定，点击应用操作栏按钮，启动或重启应用
+     <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141934103-7473544c-f2bd-440c-a33d-6a9333495361.png" width="800px"></div><br>
 
 3. 通过 config-UI 配置 Dev Lake 数据源<br>
    * 3.1 点击 config-ui 右侧的链接
