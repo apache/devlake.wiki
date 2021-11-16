@@ -77,5 +77,5 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 
 # Congratulations! 
 Now you've seen the pre-defined dashboards and charts, you can continue:
-* share the dashboard to your colleagues
+* share the dashboard to your team.
 * create your own customized dashboards or charts in Grafana. All data is stored in Mysql. You can check the detailed database schema by Navicat or PgAdmin.
