@@ -18,21 +18,18 @@
      
      
      
-   * 1.2 使用邮箱，Github账号或手机号/登录
-     <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
+   * 1.2 使用邮箱，Github账号或手机号登录
+     <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br> 
      
-     
-   * 1.3 已登录用户可填写 “Application Name”，然点击 “Clone” 按钮，将 Tin 应用克隆到自己的工作空间。
+   * 1.3 登录后，输入Merico提供的有效许可证。该许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。其他表单项如 “Application Name” 和 “Tag” 可选填。
+     <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
+
+   * 1.4 点击 “Clone” 按钮，将 Tin 应用克隆到自己的工作空间。
      <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
-
-     **提示：** 输入Merico提供的有效许可后，您可以免费体验当前Tin应用。许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。
-     <div><img src="https://user-images.githubusercontent.com/8170159/141932109-f5557860-edc2-4375-8cce-3e19e43ebfc9.png" width="600px"></div><br>
-
-
-   * 1.4 点击 "RUN NOW"，启动这个应用。
+   * 1.5 点击 "RUN NOW"，启动这个应用。
      <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
 
-   * 1.5 点击 "Endpoint List" 按钮，进入 Endpoint 列表，列表显示所有应用的入口。
+   * 1.6 点击 "Endpoint List" 按钮，进入 Endpoint 列表，列表显示所有应用的入口。
      <div><img src="https://user-images.githubusercontent.com/8170159/141944010-a1993628-31b0-45f2-b6f0-5d3a58f37f78.png" width="600px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
 
