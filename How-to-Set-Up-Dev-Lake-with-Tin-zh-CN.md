@@ -14,7 +14,7 @@
 # 步骤
 
 ## 1. 登录 TeamCode ，使用 Tin 克隆应用
-   * 1.1 获取将要克隆的应用链接，在浏览器中打开。
+   * 1.1 在新标签中打开这个[链接](https://www.teamcode.com/tin/clone?applicationId=259777118600769536)
      
      
      
