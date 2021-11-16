@@ -76,6 +76,6 @@
 
 # 恭喜你！配置完毕。
 你已经看到了我们预置的数据面板，你可以：
-* 将数据面板链接分享给你的同事们
+* 将数据面板链接分享给你的团队
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
 * 在 Grafana 上通过 SQL 创建自定义图表。所有的数据存在 mysql 里，可以通过 Navicat, PgAdmin 等连接此数据库查看详细 Schema 信息
