@@ -21,7 +21,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
    * 1.2 Log in to Tin with your email, github account or mobile number.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
 
-   * 1.3 After logging in, enter the valid license provided by Merico. The license will specify the free experience time, after which the Tin application will automatically stop running. Other form fields such as "Application Name" and "Tag" are optional.
+   * 1.3 (This step can be ignored for internal testing) After logging in, enter the valid license provided by Merico. The license will specify the free experience time, after which the Tin application will automatically stop running. Other form fields such as "Application Name" and "Tag" are optional.
      <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
 
    * 1.4 Click "Clone" button to clone the Tin app to your workspace.
