@@ -36,9 +36,9 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
      
 
 ## 2. (Very important!!!) Set the password for `config-ui` and `mysql`
-   
-   **Disclaimer:** You can protect your private information by setting username and password, we are not responsible or liable for any information leakage (such as token leakage) caused by not setting username and password.
-   
+
+   > **Disclaimer:** To protect your information, it is critical for users of the TeamCode hosting to update settings to fully password protect both the private and public elements of your instance. We built Dev Lake as a self-hosted product, in part to ensure users have total protection and ownership of their data, while the same remains true for the TeamCode hosting, this risk point can only be eliminated by the end-user.
+
    * 2.1 Click the password lock button on the right side of the Endpoint
      <div><img src="https://user-images.githubusercontent.com/8170159/141955116-4ae208f5-c964-445b-abc7-5b6afcfbfc1a.png" width="800px"></div><br>
    * 2.2 Keep the Basic Auth switch on, enter the username and click Generate Password
