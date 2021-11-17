@@ -21,7 +21,7 @@
    * 1.2 使用邮箱，Github账号或手机号登录
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br> 
      
-   * 1.3 （内部测试时可跳过此步骤）登录后，输入Merico提供的有效许可证。该许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。其他表单项如 “Application Name” 和 “Tag” 可选填。
+   * 1.3 （可选，可跳过此步骤）登录后，输入Merico提供的有效许可证。该许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。其他表单项如 “Application Name” 和 “Tag” 可选填。
      <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
 
    * 1.4 点击 “Clone” 按钮，将 Tin 应用克隆到自己的工作空间。
