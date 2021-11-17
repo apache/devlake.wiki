@@ -105,6 +105,11 @@ This plugin needs no configuration and will automatically work.
 }
 ```
 
-This is just the name of your user or organization for "owner" in Github and then the name of your repository. If you look at the project url you want to analyze in Github, you can see these in the url. For example, "https://github.com/facebook/react" has the "owner" as "facebook" and the "repositoryName" as "react"
+This is just the name of your user or organization for "owner" in Github and then the name of your repository. If you look at the project url you want to analyze in Github, you can see these in the url. For example, "https://github.com/facebook/react" has the "owner" as "facebook" and the "repositoryName" as "react".
+
+Due to the rate limit of Github (2k requests per hour), if you just want to try out Dev Lake, you can try collecting data from one of the following repos, which have relatively small amounts of data:
+* https://github.com/merico-dev/lake
+* https://github.com/facebook/react
+* https://github.com/freeCodeCamp/freeCodeCamp
 
 
