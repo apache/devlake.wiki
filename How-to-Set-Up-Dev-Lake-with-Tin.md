@@ -67,7 +67,7 @@ Additional form fields such as "Application Name" and "Tag" are optional.
 
 ## 4. Trigger Data collection
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
-   * 4.2 Modify the JSON according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
+   * 4.2 Modify the JSON according to the data to be collected. Configuration method can be found here：[How to use the triggers page](https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page)
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
    * 4.3 Click `Trigger Collection`, wait for the data collection to complete.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
