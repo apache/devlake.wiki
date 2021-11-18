@@ -20,18 +20,17 @@ This guide will walk you through this process, and a few important steps to ensu
 ## 1. Login to Tin and clone the Dev Lake app
    * 1.1 Navigate to [TeamCode](https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
      
-     
-     
    * 1.2 Log in to Tin with your email, Github account, or phone number.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
 
-   * 1.3 (Optional) After logging in, enter a valid license provided by Merico. The license will provide you with free credits to use, once the credits expire, the Tin application will automatically stop running without incurring any charges. 
-
-Additional form fields such as "Application Name" and "Tag" are optional.
-     <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
+   * 1.3 (Optional) After logging in, you can change the “Application Name” or “Tag”。
+     <br>
 
    * 1.4 Click "Clone" button to clone the Tin app to your workspace.
-     <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
+     > **Note:** Tin will give new users a free trial for a certain length of time, which is determined by the instance size. After the free trial time, the Tin app will automatically stop working. You will not be charged for the whole process. If you want to continue using Tin to run your application, you can approach us on <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a> to get a Tin license, which will give you a certain amount of time to use it.
+
+   <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
+
 
    * 1.5 Click "RUN NOW" to initiate the application.
      <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
