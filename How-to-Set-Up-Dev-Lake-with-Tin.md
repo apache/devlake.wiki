@@ -72,7 +72,7 @@ Additional form fields such as "Application Name" and "Tag" are optional.
    * 4.3 Click `Trigger Collection`, wait for the data collection to complete.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
-** 5. Browse dashboards and charts
+## 5. Browse dashboards and charts
    * 5.1 After the data collection has completed, click `View Dashboards` button in the top-left corner of the page.
    * 5.2 Enter username `admin` and password `admin`
    * 5.3 Browse Demo Dashboards
