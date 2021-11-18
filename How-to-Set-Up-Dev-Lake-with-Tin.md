@@ -51,7 +51,6 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
    * 3.1 Go to 'Config-UI' page by the link at the right
      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
    * 3.2 Enter username and password set in Step2
-     <div><img src="https://user-images.githubusercontent.com/14050754/141824150-379152cf-0632-4123-8249-3b6fcd235611.png" width="400px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/14050754/141823909-1a85390a-fc6f-4d46-a7c1-fc7b8ac9d724.png" width="800px"></div><br>
    * 3.3 Add data sources. 4 DevOps tools are supported：
       * [Collect Github data](https://github.com/merico-dev/lake/blob/main/plugins/github/README.md)
