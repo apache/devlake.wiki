@@ -2,7 +2,9 @@
 | --- | --- |
 
 # 目的
-通过 Tin 在云端环境构建 Dev Lake，可以更快速的体验 Dev Lake，并把配置好的数据大盘分享给你的团队。
+Dev Lake可以完全自我托管，但是你也可以免费设置一个云实例。与TeamCode合作，Tin提供了一个即插即用的解决方案，以建立一个云环境来更容易地运行Dev Lake，并实现Dev Lake仪表板的共享。<br><br>
+Tin自动构建了必要的环境，而不需要你自己安装依赖性。
+本指南将指导你完成这一过程，以及确保完全安全部署的几个重要步骤。 
 
 # 安装步骤目录
 [1. 克隆 Dev Lake 应用](#1-登录-teamcode-使用-tin-克隆应用)<br/>
@@ -16,16 +18,19 @@
 ## 1. 登录 TeamCode ，使用 Tin 克隆应用
    * 1.1 在新标签中打开这个[链接](https://www.teamcode.com/tin/clone?applicationId=259777118600769536)
      
-     
-     
    * 1.2 使用邮箱，Github账号或手机号登录
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br> 
      
-   * 1.3 （可选，可跳过此步骤）登录后，输入Merico提供的有效许可证。该许可会指定免费体验时间，Tin应用运行超过这个时间后，会自动停止运行。其他表单项如 “Application Name” 和 “Tag” 可选填。
-     <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
+   * 1.3 （可选）登录后，可以更改 “Application Name” 或者 “Tag”。
+     <br>
 
    * 1.4 点击 “Clone” 按钮，将 Tin 应用克隆到自己的工作空间。
-     <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
+   > **注：**
+   Tin会给新用户提供一定时长的免费试用，时长由实例大小决定。超过免费体验时间后，Tin应用会自动停止运行，您不会被收取任何费用。如果您想要继续使用 Tin 来运行应用，可以 
+   在 <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a> 上找我们获取 Tin 的许可证，该许可证会给你提供一定时长的使用额度。
+
+   <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
+
    * 1.5 点击 "RUN NOW"，启动这个应用。
      <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
 
