@@ -18,7 +18,7 @@ This guide will walk you through this process, and a few important steps to ensu
 # Installation Steps
 
 ## 1. Login to Tin and clone the Dev Lake app
-   * 1.1 Navigate to [TeamCode] in a new tab. (https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
+   * 1.1 Navigate to [TeamCode] (https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
      
      
      
