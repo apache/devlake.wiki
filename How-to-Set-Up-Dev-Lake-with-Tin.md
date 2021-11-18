@@ -1,8 +1,12 @@
 [English](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin) | [中文](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin-zh-CN) |
 | --- | --- |
 
-# Goal
-Build Dev Lake in a cloud environment with Tin to get a quicker experience with Dev Lake and share the configured data dashboard with your team. Tin auto-builds environment without cumbersome process to install dependencies. 
+# Overview
+Dev Lake can be totally self hosted, however you can also set up a cloud instance for free. Partnering with TeamCode, Tin is offered as a plug and play solution to set up a cloud environment to run Dev Lake more easily, and to enable the sharing of your Dev Lake dashboard. 
+
+Tin auto-builds the necessary environment without requiring you to install dependencies yourself. 
+
+This guide will walk you through this process, and a few important steps to ensure a totally secure deployment.  
 
 # Table of Installation steps
 [1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
@@ -14,20 +18,22 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 # Installation Steps
 
 ## 1. Login to Tin and clone the Dev Lake app
-   * 1.1 Open this [link](https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
+   * 1.1 Navigate to [TeamCode] in a new tab. (https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
      
      
      
-   * 1.2 Log in to Tin with your email, github account or mobile number.
+   * 1.2 Log in to Tin with your email, Github account or phone number.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819313-1e9e5920-a9d2-42bf-9805-dcf21cbb8b8f.png" width="600px"></div><br>
 
-   * 1.3 (Optional. This step can be skipped) After logging in, enter a valid license provided by Merico. The license will specify the free experience time, after which the Tin application will automatically stop running. Other form fields such as "Application Name" and "Tag" are optional.
+   * 1.3 (Optional. This step can be skipped) After logging in, enter a valid license provided by Merico. The license will provide you with free credits to use, once the credits expire, the Tin application will automatically stop running without incurring any charges. 
+
+Additional form fields such as "Application Name" and "Tag" are optional.
      <div><img src="https://user-images.githubusercontent.com/8170159/141974607-374c1923-f0ab-4128-b009-511d26f3a01e.png" width="600px"></div><br>
 
    * 1.4 Click "Clone" button to clone the Tin app to your workspace.
      <div><img src="https://user-images.githubusercontent.com/14050754/141819867-2bb64721-4d21-47b1-bac6-36d33f236250.png" width="600px"></div><br>
 
-   * 1.5 Click "RUN NOW" to start the app
+   * 1.5 Click "RUN NOW" to initiate the application.
      <div><img src="https://user-images.githubusercontent.com/8170159/141928920-ca2fd85a-cbdc-41d9-83d8-0b4808907070.png" width="600px"></div><br>
 
    * 1.6 Click the "Endpoint List" button to go to the Endpoint list, with the entry points for all apps displayed.
@@ -35,7 +41,7 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
      <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
      
 
-## 2. (Very important!!!) Set the password for `config-ui` and `mysql`
+## 2. (Critical) Set the password for `config-ui` and `mysql`
 
    > **Disclaimer:** For users using Tin to host Dev Lake in the cloud, it is critical to set passwords to secure the data and configuration information under the instance. We built Dev Lake as a self-hosted product, in part to ensure users have total protection and ownership of their data, while the same remains true for the Tin hosting, this risk point can only be eliminated by the end-user.
 
@@ -48,11 +54,11 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
      <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
 
 ## 3. Configure data sources for Dev Lake<br>
-   * 3.1 Go to 'Config-UI' page by the link at the right
+   * 3.1 Navigate to 'Config-UI' page using the link at the right
      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
-   * 3.2 Enter username and password set in Step2, you can see the config-UI page
+   * 3.2 Enter username and password that you set in Step2. You can now see the config-UI page
      <div><img src="https://user-images.githubusercontent.com/14050754/141823909-1a85390a-fc6f-4d46-a7c1-fc7b8ac9d724.png" width="800px"></div><br>
-   * 3.3 Add data sources. 4 DevOps tools are supported：
+   * 3.3 Add data sources. 4 DevOps tools are currently supported：
       * [Collect Github data](https://github.com/merico-dev/lake/blob/main/plugins/github/README.md)
       * [Collect Gitlab data](https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md)
       * [Collect Jenkins data](https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md)
@@ -61,19 +67,18 @@ Build Dev Lake in a cloud environment with Tin to get a quicker experience with 
 
 ** 4. Trigger Data collection
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
-   * 4.2 Modify the json according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
+   * 4.2 Modify the JSON according to the data to be collected. Configuration method：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
    * 4.3 Click `Trigger Collection`, wait for the data collection to complete.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
 ** 5. Browse dashboards and charts
-   * 5.1 After the data collection is complete, click `View Dashboards` button in the top-left corner of the page.
+   * 5.1 After the data collection has completed, click `View Dashboards` button in the top-left corner of the page.
    * 5.2 Enter username `admin` and password `admin`
    * 5.3 Browse Demo Dashboards
      <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
 
 # Congratulations! 
-Now you've seen the pre-defined dashboards and charts, you can continue:
-* share the dashboard to your team.
+Now that you're oriented with the pre-defined dashboards and charts, you can get started with more customized setup and on sharing the dashboard with colleagues and teams using the 'public' URL.
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
 * create your own customized dashboards or charts in Grafana. All data is stored in Mysql. You can check the detailed database schema by Navicat or PgAdmin.
