@@ -11,7 +11,7 @@ This guide will walk you through this process, and a few important steps to ensu
 # Table of Installation steps
 [1. Clone Dev Lake](#tin)<br/>
 [2. Set passwords for `config-UI` and `MySQL`](#auth)<br/>
-[3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)(#add-data-source)<br/>
+[3. Configure data sources for Dev Lake](#add-data-source)<br/>
 [4. Trigger Data collection](#data-collection)<br/>
 [5. Browse dashboards and charts](#dashboards)<br/>
 
