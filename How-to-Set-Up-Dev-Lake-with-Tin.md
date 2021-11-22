@@ -85,4 +85,4 @@ Message us on <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Di
 # Congratulations! 
 Now that you're oriented with the pre-defined dashboards and charts, you can get started with more customized setup and on sharing the dashboard with colleagues and teams using the 'public' URL.
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
-* create your own customized dashboards or charts in Grafana. All data is stored in Mysql. You can check the detailed database schema by Navicat or PgAdmin.
+* create your own customized dashboards or charts in Grafana. All data is stored in Mysql. You can check the detailed database schema by Navicat, pgAdmin or other tools.
