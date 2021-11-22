@@ -76,7 +76,12 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
    * 5.3 查看我们预置的面板：Demo Dashboards
      <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
 
-# 恭喜你！配置完毕。
+# 安装遇到问题?
+请在 <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a> 上给我们发消息
+<div><img src="https://user-images.githubusercontent.com/14050754/142797357-7a057882-8e2b-4cfa-960e-4a30ec7660ea.png" width="800px"></div>
+<br>
+
+# 恭喜你！配置完毕
 你已经看到了我们预置的数据面板，你可以：
 * 将数据面板链接分享给你的团队
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
