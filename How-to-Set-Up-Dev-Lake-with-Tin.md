@@ -77,6 +77,12 @@ This guide will walk you through this process, and a few important steps to ensu
    * 5.3 Browse Demo Dashboards
      <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
 
+
+# Need help?
+Message us on <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a>
+<div><img src="https://user-images.githubusercontent.com/14050754/142797357-7a057882-8e2b-4cfa-960e-4a30ec7660ea.png" width="800px"></div>
+<br>
+
 # Congratulations! 
 Now that you're oriented with the pre-defined dashboards and charts, you can get started with more customized setup and on sharing the dashboard with colleagues and teams using the 'public' URL.
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
