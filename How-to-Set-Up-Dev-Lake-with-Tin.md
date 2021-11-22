@@ -9,15 +9,15 @@ Tin auto-builds the necessary environment without requiring you to install depen
 This guide will walk you through this process, and a few important steps to ensure a totally secure deployment.  
 
 # Table of Installation steps
-[1. Clone Dev Lake](#1-Login-to-Tin-and-clone-the-Dev-Lake-app)<br/>
-[2. Set passwords for `config-UI` and `MySQL`](#2-Very-important-Set-the-password-for-config-ui-and-mysql)<br/>
-[3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)<br/>
-[4. Trigger Data collection](#4-Trigger-Data-collection)<br/>
-[5. Browse dashboards and charts](#5-Browse-dashboards-and-charts)<br/>
+[1. Clone Dev Lake](#tin)<br/>
+[2. Set passwords for `config-UI` and `MySQL`](#auth)<br/>
+[3. Configure data sources for Dev Lake](#3-Configure-data-sources-for-Dev-Lake)(#add-data-source)<br/>
+[4. Trigger Data collection](#data-collection)<br/>
+[5. Browse dashboards and charts](#dashboards)<br/>
 
 # Installation Steps
 
-## 1. Login to Tin and clone the Dev Lake app
+## 1. Login to Tin and clone the Dev Lake app<a id="tin"></a>
    * 1.1 Navigate to [TeamCode](https://www.teamcode.com/tin/clone?applicationId=259777118600769536) in a new tab.
      
    * 1.2 Log in to Tin with your email, Github account, or phone number.
@@ -40,7 +40,7 @@ This guide will walk you through this process, and a few important steps to ensu
      <div><img src="https://user-images.githubusercontent.com/8170159/141952139-7b2c8cfa-aaac-4746-8c3b-a8d386b739bb.png" width="600px"></div><br>
      
 
-## 2. (Critical) Set the password for `config-ui` and `mysql`
+## 2. (Critical) Set the password for `config-ui` and `mysql`<a id="auth"></a>
 
    > **Disclaimer:** For users using Tin to host Dev Lake in the cloud, it is critical to set passwords to secure the data and configuration information under the instance. We built Dev Lake as a self-hosted product, in part to ensure users have total protection and ownership of their data, while the same remains true for the Tin hosting, this risk point can only be eliminated by the end-user.
 
@@ -52,7 +52,7 @@ This guide will walk you through this process, and a few important steps to ensu
      <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
 
-## 3. Configure data sources for Dev Lake<br>
+## 3. Configure data sources for Dev Lake<a id="add-data-source"></a>
    * 3.1 Navigate to 'Config-UI' page using the link at the right
      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
    * 3.2 Enter username and password that you set in Step2. You can now see the config-UI page
@@ -64,14 +64,14 @@ This guide will walk you through this process, and a few important steps to ensu
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
 
 
-## 4. Trigger Data collection
+## 4. Trigger Data collection<a id="data-collection"></a>
    * 4.1 Click `Triggers` in side nav, enter 'Trigger Collection' page
    * 4.2 Modify the JSON according to the data to be collected. Configuration method can be found here：[How to use the triggers page](https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page)
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div>
    * 4.3 Click `Trigger Collection`, wait for the data collection to complete.
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div>
 
-## 5. Browse dashboards and charts
+## 5. Browse dashboards and charts<a id="dashboards"></a>
    * 5.1 After the data collection has completed, click `View Dashboards` button in the top-left corner of the page.
    * 5.2 Enter username `admin` and password `admin`
    * 5.3 Browse Demo Dashboards
