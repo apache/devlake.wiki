@@ -77,7 +77,7 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
      <div><img src="https://user-images.githubusercontent.com/14050754/141965486-7182f9c4-860e-4799-a665-0863c2eac2fa.png" width="600px"></div><br>
 
 # 安装遇到问题?
-请在 <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a> 上给我们发消息
+请在 config-UI 页面点击进入 <a href="https://discord.com/invite/83rDG6ydVZ" target="_blank">Discord</a>，给我们发消息
 <div><img src="https://user-images.githubusercontent.com/14050754/142797357-7a057882-8e2b-4cfa-960e-4a30ec7660ea.png" width="800px"></div>
 <br>
 
