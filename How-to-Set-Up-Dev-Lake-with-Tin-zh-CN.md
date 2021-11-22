@@ -7,15 +7,15 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
 本指南将指导你完成这一过程，以及确保完全安全部署的几个重要步骤。 
 
 # 安装步骤目录
-[1. 克隆 Dev Lake 应用](#1-登录-teamcode-使用-tin-克隆应用)<br/>
-[2. 设置 config-UI 和 MySQL 的密码](#2-非常重要使用-tin-分别设置-config-ui-endpoint-和-mysql-endpoint-的密码)<br/>
-[3. 配置Dev Lake数据源](#3-通过-config-ui-配置-dev-lake-数据源)<br/>
-[4. 收集数据](#4-收集数据)<br/>
-[5. 查看图表](#5-查看图表)<br/>
+[1. 克隆 Dev Lake 应用](#tin)<br/>
+[2. 设置 config-UI 和 MySQL 的密码](#auth)<br/>
+[3. 配置Dev Lake数据源](#add-data-source)<br/>
+[4. 收集数据](#data-collection)<br/>
+[5. 查看图表](#dashboards)<br/>
 
 # 步骤
 
-## 1. 登录 TeamCode ，使用 Tin 克隆应用
+## 1. 登录 TeamCode ，使用 Tin 克隆应用<a id="tin"></a>
    * 1.1 在新标签中打开这个[链接](https://www.teamcode.com/tin/clone?applicationId=259777118600769536)
      
    * 1.2 使用邮箱，Github账号或手机号登录
@@ -40,7 +40,7 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
 
      
 
-## 2. （非常重要！！！）使用 Tin 分别设置 config-ui 和 mysql 的密码
+## 2. （非常重要！！！）使用 Tin 分别设置 config-ui 和 mysql 的密码<a id="auth"></a>
    
    > **声明:** 对于使用 Tin 在云端托管 Dev Lake 的用户，设置密码来保护实例下配置信息的安全是至关重要的。Dev Lake作为一个自我托管的产品，部分是为了确保用户对数据有完全的保护和所有权，对于 Tin 托管来说也是如此，这个风险点需要由终端用户来消除。
    
@@ -52,7 +52,7 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
      <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="600px">
       <img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
 
-## 3. 通过 config-UI 配置 Dev Lake 数据源<br>
+## 3. 通过 config-UI 配置 Dev Lake 数据源<a id="add-data-source"></a>
    * 3.1 点击 config-ui 右侧的链接
      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
    * 3.2 输入步骤2中配置的用户名与密码
@@ -63,14 +63,14 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
       * [Collect Gitlab data](https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md)
       * [Collect Jenkins data](https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md)
       * [Collect Jira data](https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md)
-## 4. 收集数据
+## 4. 收集数据<a id="data-collection"></a>
    * 4.1 点击左侧导航里的 `Triggers`，进入数据收集页面
    * 4.2 根据待收集的数据配置 json。配置方法参考：https://github.com/merico-dev/lake/wiki/How-to-use-the-triggers-page
       <div><img src="https://user-images.githubusercontent.com/14050754/141781758-9b2b667a-0742-4605-b61e-7c3eca61242f.png" width="600px"></div><br>
    * 4.3 点击 `Trigger Collection` 按钮，等待数据收集完成。
       <div><img src="https://user-images.githubusercontent.com/14050754/141786411-34360075-07dc-49c6-aafb-239344da5161.png" width="600px"></div><br>
 
-## 5. 查看图表
+## 5. 查看图表<a id="dashboards"></a>
    * 5.1 数据收集完成后，点击左上角的 `View Dashboards` 按钮
    * 5.2 输入用户名 `admin`, 密码 `admin`
    * 5.3 查看我们预置的面板：Demo Dashboards
@@ -84,4 +84,4 @@ Tin自动构建了必要的环境，而不需要你自己安装依赖性。
 你已经看到了我们预置的数据面板，你可以：
 * 将数据面板链接分享给你的团队
    <div><img src="https://user-images.githubusercontent.com/14050754/141826576-4271c728-8a3e-445c-8c0b-915483a2ac01.png" width="600px"></div><br>
-* 在 Grafana 上通过 SQL 创建自定义图表。所有的数据存在 mysql 里，可以通过 Navicat, PgAdmin 等连接此数据库查看详细 Schema 信息
+* 在 Grafana 上通过 SQL 创建自定义图表。所有的数据存在 mysql 里，可以通过 Navicat, pgAdmin 等工具连接此数据库查看详细 Schema 信息
