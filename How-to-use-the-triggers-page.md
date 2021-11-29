@@ -31,24 +31,6 @@ The sample JSON to send looks like this:
         "owner": "merico-dev"
       }
     }
-  ],
-  [
-    {
-      "plugin": "jiradomain",
-      "options": {}
-    },
-    {
-      "plugin": "gitlabdomain",
-      "options": {}
-    },
-    {
-      "plugin": "jenkinsdomain",
-      "options": {}
-    },
-    {
-      "plugin": "githubdomain",
-      "options": {}
-    }
   ]
 ]
 ```
