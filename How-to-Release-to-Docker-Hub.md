@@ -20,6 +20,10 @@ https://hub.docker.com/repository/docker/mericodev/lake
 
 NOTE: It is important that you change "tagname" to the next tag based on github tags. https://github.com/merico-dev/lake/tags
 
+## Set up your .env file
+
+1. `cp .env.example .env`
+
 ## Build Config-UI Docker Image Locally
 
 1. `cd config-ui`
