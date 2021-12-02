@@ -23,7 +23,9 @@ NOTE: It is important that you change "tagname" to the next tag based on github 
 ## Build Config-UI Docker Image Locally
 
 1. `cd config-ui`
-2. `docker build -t mericodev/config-ui:x.y.z .`
+2. `npm i`
+3. `npm run build-production`
+4. `docker build -t mericodev/config-ui:x.y.z .`
 
 ## Build Lake Docker Image Locally
 
