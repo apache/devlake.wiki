@@ -50,8 +50,7 @@ This guide will walk you through this process, and a few important steps to ensu
      <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="800px"></div><br>
    * 2.3 Save the password, click OK, click the App Action Bar button to start or restart the app
      <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
-     <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
-
+   
 ## 3. Configure data sources for Dev Lake<a id="add-data-source"></a>
    * 3.1 Navigate to 'Config-UI' page using the link at the right
      <div><img src="https://user-images.githubusercontent.com/14050754/141780050-215b698c-4851-4ef2-a41b-f78816681241.png" width="800px"></div><br>
