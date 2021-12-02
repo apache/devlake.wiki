@@ -7,6 +7,7 @@ We have two images that have to be updated
 ```
 https://hub.docker.com/repository/docker/mericodev/config-ui
 https://hub.docker.com/repository/docker/mericodev/lake
+https://hub.docker.com/repository/docker/mericodev/grafana
 ```
 
 ## Prerequisites
@@ -30,6 +31,11 @@ docker rmi -f $(docker images -a -q)
 ## Set up your .env file
 
 1. `cp .env.example .env`
+
+## Build Grafana Docker Image Locally
+
+1. `cd grafana`
+2. `docker build -t mericodev/grafana:x.y.z-test .`
 
 ## Build Config-UI Docker Image Locally
 
