@@ -20,6 +20,13 @@ https://hub.docker.com/repository/docker/mericodev/lake
 
 NOTE: It is important that you change "tagname" to the next tag based on github tags. https://github.com/merico-dev/lake/tags
 
+## (optional) Clean old docker images from your machine
+
+```
+docker rm -f $(docker ps -a -q)
+docker rmi -f $(docker images -a -q)
+```
+
 ## Set up your .env file
 
 1. `cp .env.example .env`
@@ -36,7 +43,7 @@ NOTE: It is important that you change "tagname" to the next tag based on github 
 1. cd to project root
 2. `docker build -t mericodev/lake:x.y.z-test .`
 
-## Test and Verify Everything Locally
+## (optional: use this if you want to debug docker) Test and Verify Everything Locally
 
 1. For this, you will need to change the `docker-compose.yml` file from `image: mericodev/lake:x.y.z` to `build: .`
 2. Change the `docker-compose.yml` again from `image: mericodev/config-ui:x.y.z` to `build: config-ui/.`
@@ -70,12 +77,7 @@ And see a 200 Response.
 1. Revert the changes you made to `docker-compose.yml`
 2. Update the tag names for both images in `docker-compose.yml` to the new tagname you pushed (x.y.z-test)
 3. Run the docker images `docker-compose down; docker-compose up -d` that you pull from docker hub
-4. Clean your local machine of cached docker images
-```
-docker rm -f $(docker ps -a -q)
-docker rmi -f $(docker images -a -q)
-```
-5. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
+4. Full QA Verification - https://github.com/merico-dev/lake/wiki/QA-Release-Plan
 
 ## Update the code in github for new version tags
 
