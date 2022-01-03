@@ -12,6 +12,7 @@ Welcome to the Dev Lake wiki!
 * [How-to-find-the-custom-field-ID-in-Jira](https://github.com/merico-dev/lake/wiki/How-to-find-the-custom-field-ID-in-Jira)
 * [How-to-Release-to-Docker-Hub](https://github.com/merico-dev/lake/wiki/How-to-Release-to-Docker-Hub)
 * [How-to-Set-Up-Dev-Lake-with-Tin](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin)
+* [How to enable a debugger](https://github.com/merico-dev/lake/wiki/How-to-enable-a-debugger-in-Go)
 
 ## Product
 
