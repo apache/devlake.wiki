@@ -22,6 +22,7 @@ Welcome to the Dev Lake wiki!
 
 * [Data-Schema](https://github.com/merico-dev/lake/wiki/Data-Schema)
 * [Domain Layer Design](https://github.com/merico-dev/lake/wiki/Domain-Layer-Design)
+* [Domain Layer Schema](https://github.com/merico-dev/lake/wiki/Domain-layer-schema)
 
 ## Chinese 
 * [Data-Schema-zh-CN](https://github.com/merico-dev/lake/wiki/Data-Schema-zh-CN)
