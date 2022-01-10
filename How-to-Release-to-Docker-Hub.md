@@ -77,7 +77,7 @@ And see a 200 Response.
 
 1. `docker push mericodev/lake:x.y.z-test`
 2. `docker push mericodev/config-ui:x.y.z-test`
-3. `docker push mericodev/grafana-ui:x.y.z-test`
+3. `docker push mericodev/grafana:x.y.z-test`
 
 ## Verify again locally with the Docker Hub Images
 
