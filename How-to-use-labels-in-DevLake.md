@@ -17,7 +17,7 @@ The detailed definition of the labels below can be seen [here](https://github.co
 
 ### PR Labels
 * Labels indicating which type of work the PR is: `type/feature-development`, `type/bug-fix`
-* Labels indicating which component the PR affects: `component/plugins`, `component/config-ui`, `component/framework`, 'component/docs'
+* Labels indicating which component the PR affects: `component/plugins`, `component/config-ui`, `component/framework`, `component/docs`
 
 # How to create a new label?
 A label is composed of 2 parts: `label_category/label_value`. For instance, if you want to add labels to indicate the fixed version of a bug-type issue. The labels could be like `fixed/v0.6.0`, `fixed/v0.7.0`, etc.
