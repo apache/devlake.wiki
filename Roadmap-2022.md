@@ -1,0 +1,27 @@
+# Goal
+1. Moving to Apache Incubator and making DevLake a graduation-ready project.
+2. Explore and implement 3 typical use scenarios to help certain engineering teams and developers: 
+   - Observation of open-source project contribution and quality
+   - DORA metrics for the DevOps team
+   - SDLC workflow monitoring and improvement
+3. Better UX for end-users and contributors.
+
+
+# DevLake Roadmap
+DevLake is currently under rapid development. This page describes the project’s public roadmap, the result of an ongoing collaboration between the core maintainers and the broader DevLake community.<br><br>
+This roadmap is broken down by the goals in the last section.
+
+
+| Category | Features|
+| --- | --- |
+| More data sources across different `SDLC domains`| 1. Issue/Task Management - Jira server <br> 2. Issue/Task Management - Jira data center <br> 3. Issue/Task Management - GitLab Issues <br> 4. Issue/Task Management - Trello <br> 5. Issue/Task Management - TPAD <br> 6. Issue/Task Management - Teambition <br> 7. Issue/Task Management - Trello <br> 8. Source Code Management - GitLab on-premise <br> 9. Source Code Management - BitBucket <br> 10. Source Code Management - Gitee <br> 11. Code Review - Gerrit <br> 12. Code Review - GitLab on-premise MRs <br> | 
+| More comprehensive and flexible `engineering data model` | Milestones/features |
+| better **UX** | better **onboard experience** |
+
+
+
+
+# How to Influence Roadmap
+
+
+# Completed features (ongoing)
