@@ -20,9 +20,8 @@ This roadmap is broken down by the goals in the last section.
 
 
 # How to Influence Roadmap
-As we refine DevLake, we want your contribution during the journey.<br>
+A roadmap is only useful when it captures real user needs. We are glad to hear from you if you have specific use cases, feedback, or ideas. You can submit an issue to let us know!
+Also, if you plan to work (or are already working) on a new or existing feature, tell us, so that we can update the roadmap accordingly. We are happy to share knowledge and context to help your feature land successfully.
 
-A roadmap is only useful when it captures real user needs. If you have specific use cases, feedback, or ideas, we are glad to hear from you! If you plan to work (or are already working) on a new or existing feature, please let us know, so that we can update the roadmap accordingly. 
-We are also happy to share knowledge and context that will help your feature land successfully.
 
 # Completed Features (ongoing)
