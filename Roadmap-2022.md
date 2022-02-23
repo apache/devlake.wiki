@@ -15,13 +15,14 @@ This roadmap is broken down by the goals in the last section.
 | Category | Features|
 | --- | --- |
 | More data sources across different `SDLC domains`| 1. **Issue/Task Management - Jira server** <br> 2. **Issue/Task Management - Jira data center** <br> 3. Issue/Task Management - GitLab Issues <br> 4. Issue/Task Management - Trello <br> 5. **Issue/Task Management - TPAD** <br> 6. Issue/Task Management - Teambition <br> 7. Issue/Task Management - Trello <br> 8. **Source Code Management - GitLab on-premise** <br> 9. Source Code Management - BitBucket <br> 10. Source Code Management - Gitee <br> 11. Code Review - Gerrit <br> 12. Code Review - GitLab on-premise MRs <br> 13. **CI/CD - GitHub Action** <br> 14. CI/CD - ArgoCI <br> 15. CI/CD - ArgoCD <br> 16. CI/CD - TeamCity <br> 17. **Quality - SonarQube** <br> 18. Quality - Fossa <br> 19. QA - Selenium <br> 20. QA - Junit <br> 21. QA - JMeter <br> 22. QA - Cucumber test <br> 23. Calendar - Google Calendar <br> 24. Calendar - Zoom Calendar <br> 25. **Calendar - Lark Calendar** <br> 26. Calendar - Tencent Calendar <br> 27. Other - GitHub stars, clones, watches <br>| 
-| More comprehensive and flexible `engineering data model` | Milestones/features |
-| better **UX** | better **onboard experience** |
-
-
+| More comprehensive and flexible `engineering data model` | 1. complete standard data models for different `SDLC domains` <br> 2. allow users to modify standard tables <br> 3. allow users to create new tables <br> 4. allow users to easily define ETL rules <br> |
+| better **UX** | 1. improve config-UI design for better **onboard experience** <br> 2. improve data collection speed <br> 3. build a website and present well-organized documentation to DevLake users and contributors <br> |
 
 
 # How to Influence Roadmap
+As we refine DevLake, we want your contribution during the journey.<br>
 
+A roadmap is only useful when it captures real user needs. If you have specific use cases, feedback, or ideas, we are glad to hear from you! If you plan to work (or are already working) on a new or existing feature, please let us know, so that we can update the roadmap accordingly. 
+We are also happy to share knowledge and context that will help your feature land successfully.
 
-# Completed features (ongoing)
+# Completed Features (ongoing)
