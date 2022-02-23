@@ -1,8 +1,7 @@
-Welcome to the Dev Lake wiki!
+Welcome to the DevLake wiki!
 
 ## How we work together
 
-* [Dev-Lake-First-Release-Plan](https://github.com/merico-dev/lake/wiki/Dev-Lake-First-Release-Plan)
 * [Devlake-Development-Schedule](https://github.com/merico-dev/lake/wiki/Devlake-Development-Schedule)
 * [QA-Release-Plan](https://github.com/merico-dev/lake/wiki/QA-Release-Plan)
 
