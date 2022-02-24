@@ -1,2 +1,2 @@
-- [Domain layer schema](https://github.com/merico-dev/lake/issues/700): The issue for domain layer schema discussion
-- [Domain layer schema design document](https://merico.feishu.cn/docs/doccnvyuG9YpVc6lvmWkmmbZtUc)
+- [Design document](https://merico.feishu.cn/docs/doccnvyuG9YpVc6lvmWkmmbZtUc)
+- [Schema Discussion](https://github.com/merico-dev/lake/issues/700): The issue for domain layer schema discussion
