@@ -7,7 +7,7 @@
         <th><b>Metric Name</b></td>
         <th><b>Definition</b></td>
         <th><b>Data Required</b></td>
-        <th style="width:70%"><b>Use Scenarios and Best Practices</b></td>
+        <th style="width:70%"><b>Use Scenarios and Recommended Practices</b></td>
         <th><b>Value&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td>
     </tr>
     <tr>
