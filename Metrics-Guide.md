@@ -11,7 +11,7 @@
         <th><b>Value</b></td>
     </tr>
     <tr>
-        <td rowspan="3">Delivery Velocity</td>
+        <td rowspan="10">Delivery Velocity</td>
         <td>Requirement Count</td>
         <td>Number of issues in type "Requirement"</td>
         <td>Issue/Task Management entities: Jira issues, GitHub issues, etc</td>
