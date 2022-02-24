@@ -99,5 +99,62 @@
         <td>Lead time of issues in type "Incident"</td>
         <td>Issue/Task Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md">Jira issues</a>, <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub issues</a>, etc</td>
     </tr>
-
+    <tr>
+        <td rowspan="8">Delivery Quality</td>
+        <td>Pull Request Count</td>
+        <td>Number of Pull/Merge Requests</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+        <td rowspan="3">
+1. From the developer dimension, we evaluate the code quality of developers by combining the task complexity with the metrics related to the number of review passes and review rounds.<br>
+2. From the reviewer dimension, we observe the reviewer's review style by taking into account the task complexity, the number of passes and the number of review rounds.<br>
+3. From the project/team dimension, we combine the project phase and team task complexity to aggregate the metrics related to the number of review passes and review rounds, and identify the modules with abnormal code review process and possible quality risks.</td>
+        <td rowspan="3">1. Code review metrics are process indicators to provide quick feedback on developers' code quality<br>
+2. Promote the team to establish a unified coding specification and standardize the code review criteria<br>
+3. Identify modules with low-quality risks in advance, optimize practices, and precipitate into reusable knowledge and tools to avoid technical debt accumulation</td>
+    </tr>
+    <tr>
+        <td>Pull Request Pass Rate</td>
+        <td>Ratio of Pull/Merge Review requests to merged</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Pull Request Review Rounds</td>
+        <td>Number of cycles of commits followed by comments/final merge</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Pull Request Review Count</td>
+        <td>Number of Pull/Merge Reviewers</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+        <td>1. As a secondary indicator, assess the cost of labor invested in the code review process</td>
+        <td>1. Take inventory of project/team code review resources to avoid long waits for review sessions due to insufficient resource input</td>
+    </tr>
+    <tr>
+        <td>Bug Count</td>
+        <td>Number of bugs found during testing</td>
+        <td>Issue/Task Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md">Jira issues</a>, <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub issues</a>, etc</td>
+        <td rowspan="4">
+1. From the project or team dimension, observe the statistics on the total number of defects, the distribution of the number of defects in each severity level/type/responsible party, the cumulative trend of defects, and the change trend of the defect rate in thousands of lines, etc.<br>
+2. From version cycle dimension, observe the statistics on the cumulative trend of the number of defects/defect rate, which can be used to determine whether the growth rate of defects is slowing down, showing a flat convergence trend, and is an important reference for judging the stability of software version quality<br>
+3. From the time dimension, analyze the trend of the number of test defects, defect rate to locate the key items/key points<br>
+4. Evaluate whether the software quality and test plan are reasonable by referring to CMMI standard values</td>
+        <td rowspan="4">1. Defect drill-down analysis to inform the development of design and code review strategies and to improve the internal QA process<br>
+2. Assist teams to locate projects/modules with higher defect severity and density, and clean up technical debts<br>
+3. Analyze critical points, identify good/to-be-improved practices that affect defect count or defect rate, to reduce the amount of future defects</td>
+    </tr>
+    <tr>
+        <td>Incident Count</td>
+        <td>Number of Incidents found after shipping</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Bugs Count per 1k Lines of Code</td>
+        <td>Amount of bugs per 1,000 lines of code</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Incidents Count per 1k Lines of Code</td>
+        <td>Amount of incidents per 1,000 lines of code</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
 </table>
