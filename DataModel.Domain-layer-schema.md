@@ -1,2 +1,2 @@
-- [Design document](https://merico.feishu.cn/docs/doccnvyuG9YpVc6lvmWkmmbZtUc)
+- [Design Document](https://merico.feishu.cn/docs/doccnvyuG9YpVc6lvmWkmmbZtUc): The purpose, design rationale of the domain layer schema
 - [Schema Discussion](https://github.com/merico-dev/lake/issues/700): The issue for domain layer schema discussion
