@@ -1,4 +1,4 @@
-[English](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin) | [中文](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-Dev-Lake-with-Tin-zh-CN) |
+[English](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-DevLake-with-Tin) | [中文](https://github.com/merico-dev/lake/wiki/How-to-Set-Up-DevLake-with-Tin-zh-CN) |
 | --- | --- |
 
 # 目的
