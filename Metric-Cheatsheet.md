@@ -134,7 +134,7 @@
         <td>Number of bugs found during testing</td>
         <td>Issue/Task Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md">Jira issues</a>, <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub issues</a>, etc</td>
         <td rowspan="4">
-1. From the project or team dimension, observe the statistics on the total number of defects, the distribution of the number of defects in each severity level/type/responsible party, the cumulative trend of defects, and the change trend of the defect rate in thousands of lines, etc.<br>
+1. From the project or team dimension, observe the statistics on the total number of defects, the distribution of the number of defects in each severity level/type/owner, the cumulative trend of defects, and the change trend of the defect rate in thousands of lines, etc.<br>
 2. From version cycle dimension, observe the statistics on the cumulative trend of the number of defects/defect rate, which can be used to determine whether the growth rate of defects is slowing down, showing a flat convergence trend, and is an important reference for judging the stability of software version quality<br>
 3. From the time dimension, analyze the trend of the number of test defects, defect rate to locate the key items/key points<br>
 4. Evaluate whether the software quality and test plan are reasonable by referring to CMMI standard values</td>
@@ -156,5 +156,33 @@
         <td>Incidents Count per 1k Lines of Code</td>
         <td>Amount of incidents per 1,000 lines of code</td>
         <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Delivery Cost</td>
+        <td>Commit Author Count</td>
+        <td>Number of Contributors who have committed code</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitextractor/README.md">Git</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> commits</td>
+        <td>1. As a secondary indicator, this helps assess the labor cost of participating in coding</td>
+        <td>1. Take inventory of project/team R&D resource inputs, assess input-output ratio, and rationalize resource deployment</td>
+    </tr>
+    <tr>
+        <td rowspan="3">Delivery Capability</td>
+        <td>Build Count</td>
+        <td>The number of builds started</td>
+        <td>CI/CD entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md">Jenkins</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLabCI</a> MRs, etc</td>
+        <td rowspan="3">1. From the project dimension, compare the number of builds and success rate by combining the project phase and the complexity of tasks<br>
+2. From the time dimension, analyze the trend of the number of builds and success rate to see if it has improved over time</td>
+        <td rowspan="3">1. As a process indicator, it reflects the value flow efficiency of upstream production and research links<br>
+2. Identify excellent/to-be-improved practices that impact the build, and drive the team to precipitate reusable tools and mechanisms to build infrastructure for fast and high-frequency delivery</td>
+    </tr>
+    <tr>
+        <td>Build Duration</td>
+        <td>The duration of successful builds</td>
+        <td>CI/CD entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md">Jenkins</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLabCI</a> MRs, etc</td>
+    </tr>
+    <tr>
+        <td>Build Success Rate</td>
+        <td>The percentage of successful builds</td>
+        <td>CI/CD entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md">Jenkins</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLabCI</a> MRs, etc</td>
     </tr>
 </table>
