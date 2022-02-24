@@ -19,8 +19,6 @@ Welcome to the DevLake wiki!
 
 ## Architecture
 
-* [Data-Schema](https://github.com/merico-dev/lake/wiki/Data-Schema)
-* [Domain Layer Design](https://github.com/merico-dev/lake/wiki/Domain-Layer-Design)
 * [Domain Layer Schema](https://github.com/merico-dev/lake/wiki/Domain-layer-schema)
 
 ## Chinese 
