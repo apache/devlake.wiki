@@ -60,7 +60,7 @@
 <br>2. Encourage R&D practices of small step submissions and develop excellent coding habits</td>
     </tr>
     <tr>
-        <td>Added Lines</td>
+        <td>Added Lines of Code</td>
         <td>Accumulated number of added lines of code</td>
         <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitextractor/README.md">Git</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> commits</td>
         <td rowspan="2">
@@ -71,8 +71,33 @@
 <br>2. Encourage the team to implement a development model that matches the business requirements; develop excellent coding habits</td>
     </tr>
     <tr>
-        <td>Deleted Lines</td>
+        <td>Deleted Lines of Code</td>
         <td>Accumulated number of deleted lines of code</td>
         <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitextractor/README.md">Git</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a>/<a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> commits</td>
     </tr>
+    <tr>
+        <td>Pull Request Review Time</td>
+        <td>Time from Pull/Merge created time until merged</td>
+        <td>Source Code Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub</a> PRs, <a href="https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md">GitLab</a> MRs, etc</td>
+        <td>
+1. Observe the mean and distribution of code review time from the project/team/individual dimension to assess the rationality of the review time</td>
+        <td>1. Take inventory of project/team code review resources to avoid lack of resources and backlog of review sessions, resulting in long waiting time
+<br>2. Encourage teams to implement an efficient and responsive code review mechanism</td>
+    </tr>
+    <tr>
+        <td>Bug Age</td>
+        <td>Lead time of issues in type "Bug"</td>
+        <td>Issue/Task Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md">Jira issues</a>, <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub issues</a>, etc</td>
+        <td rowspan="2">
+1. Observe the trend of bug age and locate the key reasons.<br>
+2. According to the severity level, type (business, functional classification), affected module, source of bugs, count and observe the length of bug and incident age.</td>
+        <td rowspan="2">1. Help the team to establish an effective hierarchical response mechanism for bugs and incidents. Focus on the resolution of important problems in the backlog.<br>
+2. Improve team's and individual's bug/incident fixing efficiency. Identify good/to-be-improved practices that affect bug age or incident age</td>
+    </tr>
+    <tr>
+        <td>Incident Age</td>
+        <td>Lead time of issues in type "Incident"</td>
+        <td>Issue/Task Management entities: <a href="https://github.com/merico-dev/lake/blob/main/plugins/jira/README.md">Jira issues</a>, <a href="https://github.com/merico-dev/lake/blob/main/plugins/github/README.md">GitHub issues</a>, etc</td>
+    </tr>
+
 </table>
