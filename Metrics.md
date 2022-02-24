@@ -1,0 +1,42 @@
+# Metric 
+
+
+<table>
+    <tr>
+        <td><b>Category</b></td>
+        <td><b>Metric Name</b></td>
+        <td><b>Definition</b></td>
+        <td><b>Data Required</b></td>
+        <td><b>Use Scenarios and Best Practices</b></td>
+        <td><b>Value</b></td>
+    </tr>
+    <tr>
+        <td rowspan="3">Delivery Velocity</td>
+        <td>Requirement Count</td>
+        <td>Number of issues in type "Requirement"</td>
+        <td>Issue/Task Management entities: Jira issues, GitHub issues, etc</td>
+        <td rowspan="2">
+1. Analyze the number of requirements and delivery rate of different time cycles to find the stability and trend of the development process.
+<br>2. Analyze and compare the number of requirements delivered and delivery rate of each project/team, and compare the scale of requirements of different projects.
+<br>3. Based on historical data, establish a baseline of the delivery capacity of a single iteration (optimistic, probable and pessimistic values) to provide reference for iteration estimation.
+<br>4. Drill down to analyze the number and percentage of requirements in different phases of SDLC. Analyze rationality and identify the requirements stuck in the backlog.</td>
+        <td>1. Based on historical data, establish a baseline of the delivery capacity of a single iteration to improve the organization and planning of R&D resources.
+<br>2. Evaluate whether the delivery capacity matches the business phase and demand scale. Identify key bottlenecks and reasonably allocate resources.</td>
+    </tr>
+    <tr>
+        <td>Requirement Delivery Rate</td>
+        <td>Ratio of delivered requirements to all requirements</td>
+        <td>Issue/Task Management entities: Jira issues, GitHub issues, etc</td>
+    </tr>
+    <tr>
+        <td>Requirement Lead Time</td>
+        <td>Lead time of issues with type "Requirement"</td>
+        <td>Issue/Task Management entities: Jira issues, GitHub issues, etc</td>
+        <td>
+1. Analyze the trend of requirement lead time to observe if it has improved over time.
+<br>2. Analyze and compare the requirement lead time of each project/team to identify key projects with abnormal lead time.
+<br>3. Drill down to analyze a requirement's staying time in different phases of SDLC. Analyze the bottleneck of delivery velocity and improve the workflow.</td>
+        <td>1. Analyze key projects and critical points, identify good/to-be-improved practices that affect requirement lead time, and reduce the risk of delays
+<br>2. Focus on the end-to-end velocity of value delivery process; coordinate different parts of R&D to avoid efficiency shafts; make targeted improvements to bottlenecks.</td>
+    </tr>
+</table>
