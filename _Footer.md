@@ -1,1 +1,1 @@
-© 2021 Merico, Inc.
+© 2022 Merico, Inc.
